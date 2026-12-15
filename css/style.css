@@ -401,3 +401,34 @@ body{overscroll-behavior-y:none}
 .pvt{box-shadow:none;background:var(--card-2);margin-bottom:12px}.pvtx{font-size:clamp(14px,1.5vw,19px);line-height:1.7}
 .modal.pv:fullscreen,.modal.pv.full{max-width:none;width:100vw;height:100vh;max-height:none;border-radius:0;left:0;top:0;transform:none;animation:none}
 .modal.pv:fullscreen .mb,.modal.pv.full .mb{padding:16px 28px}
+
+/* ===== Revisi 5.2: jenjang, sasaran materi, generator ===== */
+:root{--jx:#0EA5E9;--jx-bg:#E0F2FE;--jxi:#8B5CF6;--jxi-bg:#EDE9FE;--jxii:#F59E0B;--jxii-bg:#FEF3C7}
+[data-theme="dark"]{--jx-bg:rgba(14,165,233,.18);--jxi-bg:rgba(139,92,246,.22);--jxii-bg:rgba(245,158,11,.18)}
+.semtag.jjX,.jjt.jjX{background:var(--jx-bg);color:var(--jx)}.semtag.jjXI,.jjt.jjXI{background:var(--jxi-bg);color:var(--jxi)}.semtag.jjXII,.jjt.jjXII{background:var(--jxii-bg);color:var(--jxii)}.semtag.jjS,.jjt.jjS{background:var(--card-2);color:var(--tx2)}
+.jjt{display:inline-block;font-size:10.5px;font-weight:800;border-radius:6px;padding:1px 7px;margin-right:5px;letter-spacing:.04em}
+.mfilt{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}
+.mfilt .tabs{flex:1;min-width:0}
+.tab .cnt{display:inline-block;min-width:20px;padding:0 6px;border-radius:99px;background:rgba(127,127,127,.16);font-size:11px;margin-left:4px}
+.tab.on .cnt{background:rgba(255,255,255,.25)}
+.mgh{display:flex;align-items:center;gap:8px;font-size:15px;margin:22px 0 10px}.mgh:first-of-type{margin-top:4px}.mgh .semtag{font-size:12.5px;padding:4px 12px}
+.mcard{position:relative}.mcard .tlbl{font-size:12px;color:var(--tx2);font-weight:600;margin-top:-4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mcard[data-act]{cursor:pointer}.mcard.sel{outline:2.5px solid var(--primary);outline-offset:-1px}
+.mchk{position:absolute;top:10px;right:10px;font-size:20px;color:var(--primary);background:var(--card);border-radius:6px;line-height:1;z-index:1}
+.mcard[data-act] .bd{margin-right:24px}
+.bulkbar{position:sticky;bottom:12px;z-index:30;display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px;padding:12px 16px;border-radius:16px;background:var(--card);border:1px solid var(--bd);box-shadow:0 10px 30px rgba(20,10,60,.18)}
+.tgt .jjrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.jjb{border:2px solid var(--bd);background:var(--card);border-radius:14px;padding:12px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--tx);min-height:64px;font:inherit}
+.jjb b{font-size:20px}.jjb small{font-size:11.5px;color:var(--tx3)}
+.jjb.on.jjX{border-color:var(--jx);background:var(--jx-bg)}.jjb.on.jjXI{border-color:var(--jxi);background:var(--jxi-bg)}.jjb.on.jjXII{border-color:var(--jxii);background:var(--jxii-bg)}
+.kgrp{margin-bottom:10px}.kgh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.kgh a{font-size:12px;font-weight:600;cursor:pointer;color:var(--primary)}
+.kgrid{display:flex;flex-wrap:wrap;gap:6px}
+.kc{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:7px 12px;font:inherit;font-size:13px;font-weight:600;color:var(--tx2);cursor:pointer;min-height:40px;display:flex;gap:6px;align-items:center}
+.kc.on{border-color:var(--primary);background:var(--primary-l);color:var(--primary)}
+.gcard{display:flex;flex-direction:column;gap:10px}.gcard .top{display:flex;align-items:flex-start;gap:12px}
+.gcard .mi{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:21px;flex:none}
+.gcard h4{font-size:15.5px;line-height:1.3;margin:0 0 5px}.gcard .gtag{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.gcard p{margin:0;color:var(--tx2);font-size:12.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.gcard .ghost{font-size:12px;color:var(--tx3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gcard .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--bd-l);padding-top:12px;margin-top:auto}
+.gpin{color:var(--tx3)}.gpin.on{color:#F59E0B}

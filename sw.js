@@ -3,7 +3,7 @@
  * - Pustaka CDN (Chart.js, SheetJS, jsPDF, ikon, font): cache pertama, aman karena versi dipatok
  * - Permintaan ke Google Apps Script TIDAK PERNAH di-cache (data selalu segar)
  * Naikkan VERSI setiap kali berkas frontend diubah agar pengguna menerima pembaruan. */
-const VERSI = 'pj-pro-5.1.0';
+const VERSI = 'pj-pro-5.2.0';
 const STATIS = VERSI + '-static', CDN = VERSI + '-cdn';
 const INTI = ['./', './index.html', './css/style.css', './js/config.js', './js/api.js', './js/app.js', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'];
 const HOST_CDN = ['cdn.jsdelivr.net', 'fonts.googleapis.com', 'fonts.gstatic.com'];
